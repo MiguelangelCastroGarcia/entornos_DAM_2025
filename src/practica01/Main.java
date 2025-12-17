@@ -4,8 +4,8 @@ import java.util.Scanner;
 
 public class Main {
 	
-	public static int genRandom(int num1, int num2) {
-		return (int)(Math.floor(Math.random()*(num2-num1+1)+num1));
+	public static int genRandom(int min, int max) {
+		return (int)(Math.floor(Math.random()*(max-min+1)+min));
 	}
 	
 	public static boolean isEven(int num) {
