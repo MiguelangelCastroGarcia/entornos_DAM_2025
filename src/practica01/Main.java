@@ -90,6 +90,6 @@ public class Main {
 		System.out.println("Máximo común divisor de " + lowestNum(arrayEven) + " y " + highestNum(arrayEven) + " es: " + maxCommonDivisor(lowestNum(arrayEven), highestNum(arrayEven)));
 		
 		input.close();
-		System.out.println("\nGoodbye, DIO!");
+		System.out.println("\nGoodbye!");
 	}
 }
